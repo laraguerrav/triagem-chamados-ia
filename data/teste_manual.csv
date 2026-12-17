@@ -1,0 +1,19 @@
+texto,categoria,prioridade
+"a cozinha não tá recebendo os pedidos impressos, a máquina tá com luz vermelha piscando, hoje é sexta e tá lotado",Impressão,Crítica
+"vcs podem me ajudar a colocar a impressora do bar tb? só quando der",Impressão,Normal
+"o papel sai todo branco quando chega pedido",Impressão,Alta
+"queria mudar o valor do x-tudo de 28 pra 30",Cardápio e cadastro,Normal
+"como coloco a opção de escolher o ponto da carne?",Cardápio e cadastro,Normal
+"acabou o frango, como eu tiro ele do cardápio só por hoje?",Cardápio e cadastro,Normal
+"o cliente disse que pagou no pix mas aqui continua aguardando pagamento, o motoboy tá esperando",Pagamento,Crítica
+"queria entender as taxas do cartão de crédito",Pagamento,Alta
+"um cliente reclamou que foi cobrado duas vezes",Pagamento,Alta
+"desde ontem os pedidos não entram mais no meu sistema do caixa",Integração,Alta
+"a integração caiu e tá tudo parado aqui no almoço, socorro",Integração,Crítica
+"vocês integram com o sistema que eu uso no salão?",Integração,Alta
+"não lembro a senha do painel",Acesso e conta,Normal
+"preciso dar acesso pro meu gerente",Acesso e conta,Normal
+"aparece usuário bloqueado quando tento logar",Acesso e conta,Normal
+"comprei um domínio no registro.br, como faço pra ele abrir o cardápio?",Domínio,Normal
+"o navegador diz que meu site não é seguro",Domínio,Normal
+"apontei o dns faz 2 dias e ainda não abre",Domínio,Normal
